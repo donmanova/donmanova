@@ -11,6 +11,17 @@ I write about satellites and the ground segment on [Medium](https://medium.com/@
 - **[From building dishes to booking minutes: the rise of ground station as a service](https://medium.com/@gideonewa/from-building-dishes-to-booking-minutes-the-rise-of-ground-station-as-a-service-8d42bed0e508)** (December 2026)<br>
   Why satellite teams now rent antenna time from networks like KSAT and AWS Ground Station, and the trade-offs of not owning the station.
 
+## Videos
+
+One-minute satellite stories from across Africa, animated in STK (Systems Tool Kit), on [YouTube](https://www.youtube.com/channel/UCwAajHB8sJO9UD__YrlrNJA).
+
+- **[Lake Chad Nearly Vanished, Then Came Back: 54 Years from Space](https://www.youtube.com/watch?v=qwNzb6ER6_Y)** (December 2026)<br>
+  How the lake shrank and partly recovered between 1972 and 2026, shown with Landsat and Sentinel-2 images.
+- **[Where the Harmattan comes from: tracking Sahara dust from space](https://www.youtube.com/watch?v=t9XIzxODy0s)** (December 2026)<br>
+  Following West Africa's dry-season haze back to the Bodélé Depression in Chad, as two kinds of satellite would see it.
+- **[Lagos Is Sinking, and Satellites Can See It](https://www.youtube.com/watch?v=Jz2pAfET8Ao)** (December 2026)<br>
+  How repeated radar passes can measure ground around Lekki that sinks by millimetres a year.
+
 ## Satellite software
 
 - **NigeriaSat-2 Image Fusion** (private repository): a desktop app that lines up a 5 m colour image with a 2.5 m greyscale image of the same area, combines them into a sharper colour GeoTIFF, and scores how well the colours were kept. Built with Python, Rasterio and OpenCV.
@@ -29,4 +40,4 @@ I write about satellites and the ground segment on [Medium](https://medium.com/@
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/gideon-ewa-795aa28b/) · [Medium](https://medium.com/@gideonewa)
+[LinkedIn](https://www.linkedin.com/in/gideon-ewa-795aa28b/) · [Medium](https://medium.com/@gideonewa) · [YouTube](https://www.youtube.com/channel/UCwAajHB8sJO9UD__YrlrNJA)
