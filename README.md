@@ -25,6 +25,7 @@ One-minute satellite stories from across Africa, animated in STK (Systems Tool K
 ## Satellite software
 
 - **NigeriaSat-2 Image Fusion** (private repository): a desktop app that lines up a 5 m colour image with a 2.5 m greyscale image of the same area, combines them into a sharper colour GeoTIFF, and scores how well the colours were kept. Built with Python, Rasterio and OpenCV.
+- **Telemetry Decoder** (private repository): a desktop app that converts raw NigeriaSat-2 telemetry files into engineering values and saves them as Excel workbooks, decoding several files at once. Built with Python and PyQt5.
 
 ## Web apps
 
