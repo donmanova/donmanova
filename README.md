@@ -13,13 +13,13 @@ I write about satellites and the ground segment on [Medium](https://medium.com/@
 
 ## Videos
 
-One-minute satellite stories from across Africa, animated in STK (Systems Tool Kit), on [YouTube](https://www.youtube.com/channel/UCwAajHB8sJO9UD__YrlrNJA).
+One-minute satellite stories from across Africa, animated in STK (Systems Tool Kit), on my YouTube channel, [Africa from Orbit](https://www.youtube.com/@africafromorbit).
 
-- **[Lake Chad Nearly Vanished, Then Came Back: 54 Years from Space](https://www.youtube.com/watch?v=qwNzb6ER6_Y)** (December 2026)<br>
-  How the lake shrank and partly recovered between 1972 and 2026, shown with Landsat and Sentinel-2 images.
-- **[Where the Harmattan comes from: tracking Sahara dust from space](https://www.youtube.com/watch?v=t9XIzxODy0s)** (December 2026)<br>
+- **[Lake Chad Lost Half Its Open Water, and Satellites Saw It Happen](https://www.youtube.com/watch?v=B-FKxND-4jc)** (December 2026)<br>
+  How the lake changed between 1972 and 2026 in Landsat and Sentinel-2 images, and why most of the lost water is now plants and marsh, not desert.
+- **[Where the Harmattan comes from: tracking Sahara dust from space](https://www.youtube.com/watch?v=jk8wLmZw5x0)** (December 2026)<br>
   Following West Africa's dry-season haze back to the Bodélé Depression in Chad, as two kinds of satellite would see it.
-- **[Lagos Is Sinking, and Satellites Can See It](https://www.youtube.com/watch?v=Jz2pAfET8Ao)** (December 2026)<br>
+- **[Lagos Is Sinking, and Satellites Can See It](https://www.youtube.com/watch?v=TZIoMfa2XTQ)** (December 2026)<br>
   How repeated radar passes can measure ground around Lekki that sinks by millimetres a year.
 
 ## Satellite software
@@ -41,4 +41,4 @@ One-minute satellite stories from across Africa, animated in STK (Systems Tool K
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/gideon-ewa-795aa28b/) · [Medium](https://medium.com/@gideonewa) · [YouTube](https://www.youtube.com/channel/UCwAajHB8sJO9UD__YrlrNJA)
+[LinkedIn](https://www.linkedin.com/in/gideon-ewa-795aa28b/) · [Medium](https://medium.com/@gideonewa) · [YouTube](https://www.youtube.com/@africafromorbit)
