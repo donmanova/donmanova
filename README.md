@@ -11,6 +11,10 @@ I write about satellites and the ground segment on [Medium](https://medium.com/@
 - **[From building dishes to booking minutes: the rise of ground station as a service](https://medium.com/@gideonewa/from-building-dishes-to-booking-minutes-the-rise-of-ground-station-as-a-service-8d42bed0e508)** (December 2026)<br>
   Why satellite teams now rent antenna time from networks like KSAT and AWS Ground Station, and the trade-offs of not owning the station.
 
+## Satellite software
+
+- **NigeriaSat-2 Image Fusion** (private repository): a desktop app that lines up a 5 m colour image with a 2.5 m greyscale image of the same area, combines them into a sharper colour GeoTIFF, and scores how well the colours were kept. Built with Python, Rasterio and OpenCV.
+
 ## Web apps
 
 - **[Cosmic Fieldbook](https://cosmicfieldbook.vercel.app)**: a space education platform with live public space data, guided missions, quizzes and satellite tracking. Built with Next.js and TypeScript.
