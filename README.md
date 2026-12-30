@@ -6,6 +6,8 @@ I'm an engineer working on satellite ground segments. I also build web apps, and
 
 I write about satellites and the ground segment on [Medium](https://medium.com/@gideonewa).
 
+- **[From the blackboard to orbit: how students went from reading about satellites to building them](https://medium.com/@gideonewa/from-the-blackboard-to-orbit-how-students-went-from-reading-about-satellites-to-building-them-d2523fe1b5e8)** (December 2026)<br>
+  How CubeSats and open ground station networks let students build and operate real satellites, including Nigeria EduSat-1.
 - **[From $3,000 bricks to the phone in your pocket: how satellites learned to talk to ordinary phones](https://medium.com/@gideonewa/from-3-000-bricks-to-the-phone-in-your-pocket-how-satellites-learned-to-talk-to-ordinary-phones-c117854e7674)** (December 2026)<br>
   How satellite calling went from Iridium's brick-sized handsets to Starlink reaching ordinary phones, and what that means for coverage in Africa.
 - **[From building dishes to booking minutes: the rise of ground station as a service](https://medium.com/@gideonewa/from-building-dishes-to-booking-minutes-the-rise-of-ground-station-as-a-service-8d42bed0e508)** (December 2026)<br>
